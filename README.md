@@ -1,7 +1,6 @@
 # MM Hya ASAS-SN Historical Outburst Analysis
 
 1. Scientific purpose: Identify candidate historical outbursts of MM Hya using ASAS-SN Sky Patrol V3 photometry.
-  * The repository reproduces the complete MM Hya historical recurrence analysis. ZTF, ATLAS, and supercycle component integration is pending.
 2. Data provenance: Original ASAS-SN export containing 6,576 observations.
 3. Quality criteria: SNR ≥ 5, magnitude uncertainty < 0.30, and bright-state threshold < 15.5 mag.
 4. Event grouping: Maximum 20-day separation between successive bright detections.
