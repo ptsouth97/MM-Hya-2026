@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+version: 1.0.0
+message: "If you use this software or analysis, please cite this repository."
+type: software
+
+title: "MM Hya: December 2026 Outburst Photometry and Period Analysis"
+
+authors:
+  - family-names: Crosby
+    given-names: Blake
+    orcid: "https://orcid.org/0009-0009-7995-7414"
+
+license: MIT
+
+abstract: >-
+  Reproducible photometric analysis of the December 2026
+  outburst of MM Hya, including four-night time-series
+  observations, candidate periodicities, physical waveform
+  modeling, and historical survey photometry.
+
+keywords:
+  - astronomy
+  - cataclysmic variables
+  - dwarf novae
+  - MM Hya
+  - photometry
+  - period analysis
+  - reproducible research
